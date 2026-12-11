@@ -4,19 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CaseDesk IMS · SOC Investigation Trainer</title>
-<meta name="description" content="CaseDesk: an offline SOC investigation trainer with alert queues, L1–L3 cases, a SOC simulator and mock SIEM, EDR, TIP and SOAR consoles.">
-<meta name="theme-color" content="#151C2B">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Cyber Defense Framework">
-<meta property="og:title" content="CaseDesk IMS · SOC Investigation Trainer">
-<meta property="og:description" content="CaseDesk: an offline SOC investigation trainer with alert queues, L1–L3 cases, a SOC simulator and mock SIEM, EDR, TIP and SOAR consoles.">
-<meta property="og:url" content="https://ahmed-emad-nasr.github.io/cyber-defense-framework/investigations.html">
-<meta property="og:image" content="https://ahmed-emad-nasr.github.io/cyber-defense-framework/imgs/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cyber Defense Framework: offline cybersecurity training">
-<meta name="twitter:card" content="summary_large_image">
-
 <script>try{const t=localStorage.getItem("soc-ims-theme")||"dark";document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 /* VOICE: the screen an analyst lives in all shift: an incident-management system, calm, exact, a little proud of its colours.
@@ -269,6 +256,44 @@ dialog::backdrop{background:#0a1a20b3}
 .plogo{display:flex;gap:10px;align-items:center}.plogo svg{width:22px;height:22px;color:var(--act)}.plogo b{font-size:18px}
 .psearch{display:flex;gap:8px;flex:1;max-width:560px;min-width:260px}.psearch input{flex:1}
 .psub{display:flex;gap:4px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line2)}.psub button{border:0;background:none;color:var(--mut);font:600 14.5px inherit;padding:9px 12px;border-bottom:2px solid transparent;cursor:pointer;display:flex;gap:6px;align-items:center}.psub button[aria-selected=true]{color:var(--act);border-bottom-color:var(--act)}.psub .n{font:600 11.5px var(--mono);background:var(--panel2);border-radius:999px;padding:1px 7px;color:var(--ink)}
+.tiph{display:grid;justify-items:center;gap:22px;padding:24px 4px 32px}
+.tiph-hero{display:grid;justify-items:center;gap:4px;text-align:center}
+.tiph-hero svg{width:68px;height:68px;color:var(--act)}
+.tiph-hero h2{font-size:38px;line-height:1.15;margin:8px 0 0;font-weight:700}
+.tiph-hero p{margin:0;color:var(--mut);font-size:17px}
+.tiph-card{width:100%;max-width:1040px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tiph-tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--panel2);border-bottom:1px solid var(--line)}
+.tiph-tabs button{border:0;border-bottom:2px solid transparent;background:none;color:var(--mut);font:600 16px inherit;padding:16px 10px;display:flex;gap:8px;align-items:center;justify-content:center;cursor:pointer}
+.tiph-tabs button svg{width:20px;height:20px}
+.tiph-tabs button[aria-selected=true]{color:var(--ink);background:var(--panel);border-bottom-color:var(--act);cursor:default}
+.tiph-tabs button[aria-selected=false]:hover{color:var(--ink);background:var(--panel)}
+.tiph-n{font:600 12px var(--mono);background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:1px 8px;color:var(--ink)}
+.tiph-body{display:grid;gap:12px;padding:30px clamp(16px,5vw,56px) 32px;margin:0}
+.tiph-ic{justify-self:center}.tiph-ic svg{width:46px;height:46px;color:var(--mut)}
+.tiph-body h3{text-align:center;font-size:27px;margin:0}
+.tiph-sub{text-align:center;color:var(--mut);margin:0 0 12px;font-size:16px}
+.tiph-lbl{font-weight:600;font-size:15.5px}
+.tiph-in{position:relative}.tiph-in svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--mut);pointer-events:none}
+.tiph-in input{width:100%;box-sizing:border-box;min-height:58px;padding:0 16px 0 48px;font-size:16px;border:1px solid var(--act);border-radius:8px;background:var(--panel2);color:var(--ink)}
+.tiph-in input:focus{outline:2px solid var(--act);outline-offset:1px}
+.tiph-err{margin:0;min-height:0;color:#f87171;font-size:14px}.tiph-err:empty{display:none}
+.tiph-go{width:100%;justify-content:center;min-height:58px;font-size:16px;margin-top:10px}
+.tiph-more{display:flex;gap:6px 14px;flex-wrap:wrap;justify-content:center;align-items:center;color:var(--mut);font-size:14px}
+.tiph-db svg{width:18px;height:18px}
+.tiph-lnk{border:0;background:none;color:var(--act);font:600 14px inherit;cursor:pointer;padding:6px 4px}.tiph-lnk:hover{text-decoration:underline}
+@media(max-width:620px){.tiph-tabs{grid-template-columns:1fr}.tiph-hero h2{font-size:30px}}
+.mtx{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:8px;overflow-x:auto;padding-bottom:10px;align-items:start}
+.mtx-col{display:grid;gap:6px;align-content:start}
+.mtx-h{background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;font-weight:700;font-size:13.5px}.mtx-h small{display:block;color:var(--mut);font-weight:500;font-size:12px}
+.mtx-t{display:grid;gap:2px;text-align:left;border:1px solid var(--line);border-radius:7px;padding:7px 9px;background:color-mix(in srgb,var(--act) calc(var(--h)*1%),var(--panel));color:var(--ink);cursor:pointer;font:inherit;font-size:13px;line-height:1.3}
+.mtx-t .mono{font-size:12px;font-weight:700}.mtx-t small{color:var(--mut);font-size:11.5px}
+.mtx-t:hover{border-color:var(--act)}.mtx-t[aria-pressed=true]{outline:2px solid var(--act);outline-offset:1px}
+.mt-d{margin-bottom:12px}.mt-d .boxh{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.mt-d a{display:inline-flex;gap:6px;align-items:center}.mt-d a svg{width:16px;height:16px}
+.mt-chip{cursor:pointer;font:inherit;font-size:12.5px}.mt-chip:hover{border-color:var(--act);color:var(--act)}
+.feedgh{font-size:15px;margin:18px 0 8px;color:var(--mut);font-weight:600}
+.feedg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.feedc{display:grid;gap:4px;align-content:start;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;color:var(--ink);font:inherit;cursor:pointer}
+.feedc:hover{border-color:var(--act)}.feedc .sub{font-size:13px;color:var(--mut)}.feedn{font:600 30px/1.1 var(--sans);margin:6px 0 2px}
 .pfil{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}.pfil select{width:auto}
 .vp{display:inline-block;font:600 12px var(--mono);padding:2px 9px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}.v-malicious{color:var(--sevC)}.v-suspicious{color:var(--sevH)}.v-benign{color:var(--green)}.v-internal{color:#22d3ee}.v-unknown{color:var(--mut)}
 .ihead{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin-bottom:12px}.ihead>div:first-child>svg{width:40px;height:40px;color:var(--act)}.ihead h2{margin:2px 0 6px;font-size:22px;overflow-wrap:anywhere}
@@ -3158,7 +3183,7 @@ function homeView() {
 }
 
 /* ================= PLATFORM CORE: context, actions, entities, TIP ================= */
-let PCTX = { k: "lab" }, platS = LS("soc-plat", {}), tipQ = "", tipSub = "ind", tipF = { t: "", v: "" }, edrHost = "", edrSub = "hosts", edrHT = "tl", soarSub = "pb", soarIn = "", siemSub = "search", QPRE = "";
+let PCTX = { k: "lab" }, platS = LS("soc-plat", {}), tipQ = "", tipSub = "home", tipFeed = "", tipMt = "", tipMtA = "", tipMtQ = "", tipF = { t: "", v: "" }, edrHost = "", edrSub = "hosts", edrHT = "tl", soarSub = "pb", soarIn = "", siemSub = "search", QPRE = "";
 const isSim = () => PCTX.k === "sim";
 function inSimRoute() { return isSim() && /^#sim-/.test(location.hash) }
 function pq(q) { try { return isSim() ? simEng(PCTX.sc).run(q, "spl", { maxTime: startSec(PCTX.sc) + simNow(PCTX.run) }) : qe().run(q, "spl") } catch (e) { return { ok: false, rows: [], warn: [], error: String(e) } } }
@@ -3291,17 +3316,20 @@ function sightings(v) { const r = pq(`index=* "${v.replace(/"/g, "")}"`); const 
 function tipView(B, q) {
   if (q !== undefined) tipQ = q;
   const D = tipBuild(), L = Object.values(D.ind), sim = isSim();
-  const nav = [["ind", "Indicators"], ["act", "Threat actors"], ["feeds", "Feeds"], ["watch", "Watchlist and blocks"]];
+  const nav = [["ind", "Indicators"], ["mitre", "MITRE ATT&CK"], ["act", "Threat actors"], ["feeds", "Feeds"], ["watch", "Watchlist and blocks"]];
+  if (!tipQ && tipSub === "home") return tipHome(B, L, sim);
   B.innerHTML = `<div class="plat tipv"><div class="pbar"><div class="plogo">${I.shield}<b>CaseDesk TIP</b><span class="note" style="margin:0">Threat intelligence platform · simulated</span></div>
-   <form class="psearch" id="tipF"><input type="search" id="tipI" placeholder="IP, domain, URL, email, hash, host or user" value="${esc(tipQ)}" aria-label="Look up an indicator"><button class="btn pri">${I.search}Look up</button></form></div>
+   <button type="button" class="btn sm" id="tipHomeB" title="Back to the TIP search page">${I.search}Search home</button><form class="psearch" id="tipF"><input type="search" id="tipI" placeholder="IP, domain, URL, email, hash, host or user" value="${esc(tipQ)}" aria-label="Look up an indicator"><button class="btn pri">${I.search}Look up</button></form></div>
    <div class="psub" role="tablist">${nav.map(n => `<button role="tab" data-ts="${n[0]}" aria-selected="${!tipQ && tipSub === n[0]}">${n[1]}</button>`).join("")}<span id="tipMsg" class="note" role="status" aria-live="polite" style="margin:0 0 0 auto"></span><span class="note" style="margin:0">${L.length.toLocaleString()} indicators · context: ${esc(ctxLabel())}</span></div><div id="tipB"></div></div>`;
   $("tipF").onsubmit = e => { e.preventDefault(); tipQ = $("tipI").value.trim(); tipView(B) };
-  B.querySelectorAll("[data-ts]").forEach(b => b.onclick = () => { tipSub = b.dataset.ts; tipQ = ""; if (!sim) history.replaceState(null, "", "#tip"); tipView(B) });
+  $("tipHomeB").onclick = () => { tipSub = "home"; tipQ = ""; if (!sim) history.replaceState(null, "", "#tip"); tipView(B) };
+  B.querySelectorAll("[data-ts]").forEach(b => b.onclick = () => { tipSub = b.dataset.ts; tipQ = ""; tipFeed = ""; if (!sim) history.replaceState(null, "", "#tip/" + (TIP_ROUTE[tipSub] || "db")); tipView(B) });
   const T = $("tipB");
+  B.onclick = e => { const m = e.target.closest("[data-mt]"); if (!m || !B.contains(m)) return; e.preventDefault(); if (tipSub !== "mitre" || tipQ) { tipMtA = ""; tipMtQ = "" } tipSub = "mitre"; tipQ = ""; tipMt = m.dataset.mt; if (!sim) history.replaceState(null, "", "#tip/mitre"); tipView(B); const d = B.querySelector(".mt-d"); if (d) d.scrollIntoView({ block: "nearest" }) };
   if (tipQ) return tipInd(T, tipQ, B);
   if (tipSub === "act") return tipActors(T);
-  if (tipSub === "feeds") { const F = [["CaseDesk Analyst Intel", "Indicators confirmed in investigated IMS cases", L.filter(r => r.src.some(s => s.k === "case")).length], ["CaseDesk OSINT (simulated)", "Reputation feed used by the simulator", L.filter(r => r.src.some(s => s.k === "feed")).length], ["Simulator sightings", "Indicators seen in simulator alerts", L.filter(r => r.src.some(s => s.k === "sim")).length], ["Sandbox", "Detonation verdicts for attachments and payloads", L.filter(r => r.src.some(s => s.k === "sandbox")).length], ["URL analyser", "Crawled phishing and lure pages", L.filter(r => r.src.some(s => s.k === "url")).length], ["Analyst submissions", "Indicators you added", L.filter(r => r.src.some(s => s.k === "custom")).length]];
-    T.innerHTML = `<div class="feeds">${F.map(f => `<div class="box"><div class="boxb"><b>${esc(f[0])}</b><p class="mut" style="margin:4px 0 8px">${esc(f[1])}</p><div class="mbig" style="font-size:30px">${f[2].toLocaleString()}</div><span class="note" style="margin:0">indicators · status: healthy · updated with the lab</span></div></div>`).join("")}</div>`; return }
+  if (tipSub === "mitre") return tipMitre(T, B, L);
+  if (tipSub === "feeds") return tipFeeds(T, B, L, sim);
   if (tipSub === "watch") { const S = PSt(); const rows = [...Object.entries(S.blocks).map(([k, e]) => ["Network blocked", k, e]), ...Object.entries(S.mail).map(([k, e]) => ["Mail sender blocked", k, e]), ...Object.entries(S.allow).map(([k, e]) => ["Allow-listed", k, e]), ...Object.entries(S.watch).map(([k, e]) => ["Watching", k, e])];
     T.innerHTML = rows.length ? `<table class="t"><thead><tr><th>List</th><th>Indicator</th><th>Since</th><th>By</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r[0])}</td><td>${entify(r[1])}</td><td class="mono sub">${esc(r[2].t)}</td><td class="sub">${esc(r[2].by)}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Nothing blocked or watched yet in this context. Use the actions on an indicator page.</p>`; return }
   // indicator browser
@@ -3311,12 +3339,125 @@ function tipView(B, q) {
   $("tfT").onchange = () => { tipF.t = $("tfT").value; tipView(B) }; $("tfV").onchange = () => { tipF.v = $("tfV").value; tipView(B) };
   $("tAddI").onclick = () => tipAddDlg(B);
 }
+const TIP_ROUTE = { ind: "db", mitre: "mitre", act: "actors", feeds: "feeds", watch: "watch" };
+function tipHome(B, L, sim) {
+  const mal = L.filter(r => r.vd === "malicious").length;
+  const go = sub => { tipSub = sub; tipQ = ""; if (!sim) history.replaceState(null, "", "#tip/" + TIP_ROUTE[sub]); tipView(B) };
+  B.innerHTML = `<div class="tiph">
+   <div class="tiph-hero">${I.shield}<h2>CaseDesk TIP</h2><p>Threat intelligence lookup for the lab · simulated</p></div>
+   <div class="tiph-card">
+    <div class="tiph-tabs" role="tablist"><button type="button" role="tab" aria-selected="true">${I.search}Indicator lookup</button><button type="button" role="tab" aria-selected="false" id="tipDbTab">${I.table || I.kb}Indicator database <span class="tiph-n">${L.length.toLocaleString()}</span></button></div>
+    <form class="tiph-body" id="tipF">
+     <div class="tiph-ic">${I.target || I.search}</div>
+     <h3>Indicator security check</h3>
+     <p class="tiph-sub">Analyse any IP, domain, URL, email, hash, host or user against the lab's intelligence</p>
+     <label class="tiph-lbl" for="tipI">Enter an indicator to analyse</label>
+     <div class="tiph-in">${I.search}<input type="search" id="tipI" placeholder="e.g. 203.0.113.10 or example.com" autocomplete="off" spellcheck="false"></div>
+     <p class="tiph-err" id="tipErr" role="alert"></p>
+     <button class="btn pri tiph-go">Analyse indicator</button>
+     <div class="tiph-more"><span>${L.length.toLocaleString()} indicators · ${mal.toLocaleString()} malicious · context: ${esc(ctxLabel())}</span></div>
+     <div class="tiph-more"><button type="button" class="btn tiph-db" id="tipDbBtn">${I.table || I.kb}Open indicator database</button><button type="button" class="tiph-lnk" data-go="mitre">MITRE ATT&CK</button><button type="button" class="tiph-lnk" data-go="act">Threat actors</button><button type="button" class="tiph-lnk" data-go="feeds">Feeds</button><button type="button" class="tiph-lnk" data-go="watch">Watchlist and blocks</button></div>
+    </form>
+   </div></div>`;
+  $("tipF").onsubmit = e => { e.preventDefault(); const v = $("tipI").value.trim(); if (!v) { $("tipErr").textContent = "Type an indicator first."; $("tipI").focus(); return } tipQ = v; tipSub = "ind"; tipView(B) };
+  $("tipDbTab").onclick = () => go("ind"); $("tipDbBtn").onclick = () => go("ind");
+  B.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
+  if (!sim) setTimeout(() => { const i = $("tipI"); if (i) i.focus() }, 0);
+}
+/* ---------- TIP · MITRE ATT&CK ---------- */
+const MT_ORDER = ["Reconnaissance", "Resource Development", "Initial Access", "Execution", "Persistence", "Privilege Escalation", "Defense Evasion", "Credential Access", "Discovery", "Lateral Movement", "Collection", "Command and Control", "Exfiltration", "Impact"];
+let MTDB = null;
+function tipMitreBuild() {
+  if (MTDB) return MTDB;
+  const T = {}, D = tipBuild(), L = Object.values(D.ind);
+  C.forEach(c => (c.ttp || []).forEach(t => { const [id, tac, nm] = t; if (!id) return;
+    const x = T[id] || (T[id] = { id, names: {}, tac: new Set(), cases: new Set(), ind: [], act: new Set() });
+    if (nm) x.names[nm] = (x.names[nm] || 0) + 1; if (tac) x.tac.add(tac); x.cases.add(c.id);
+    const a = (ACTORS.find(z => z[4].includes(c.cat)) || [])[0]; if (a) x.act.add(a) }));
+  L.forEach(r => r.ttp.forEach(id => { if (T[id]) T[id].ind.push(r) }));
+  Object.values(T).forEach(x => { x.n = Object.entries(x.names).sort((a, b) => b[1] - a[1])[0]?.[0] || x.id });
+  return MTDB = { T };
+}
+const mtUrl = id => /^T\d{4}(\.\d{3})?$/.test(id) ? "https://attack.mitre.org/techniques/" + id.replace(".", "/") + "/" : "";
+function tipMitre(T, B, L) {
+  const { T: M } = tipMitreBuild(), all = Object.values(M);
+  const tacs = [...MT_ORDER, ...[...new Set(all.flatMap(x => [...x.tac]))].filter(t => !MT_ORDER.includes(t)).sort()];
+  const q = tipMtQ.toLowerCase(), A = tipMtA;
+  const on = x => (!A || x.act.has(A)) && (!q || x.id.toLowerCase().includes(q) || x.n.toLowerCase().includes(q));
+  const vis = all.filter(on), max = Math.max(1, ...all.map(x => x.cases.size));
+  const cols = tacs.map(t => [t, vis.filter(x => x.tac.has(t)).sort((a, b) => b.cases.size - a.cases.size || a.id.localeCompare(b.id))]).filter(c => c[1].length);
+  const nCases = new Set(vis.flatMap(x => [...x.cases])).size, nInd = new Set(vis.flatMap(x => x.ind.map(r => r.v))).size;
+  const sel = tipMt && M[tipMt];
+  T.innerHTML = `<div class="pfil"><select id="mtA" aria-label="Threat actor"><option value="">All actors</option>${ACTORS.map(a => `<option value="${esc(a[0])}" ${A === a[0] ? "selected" : ""}>${esc(a[1])}</option>`).join("")}</select>
+    <input type="search" id="mtQ" placeholder="Filter: T1566 or phishing" value="${esc(tipMtQ)}" aria-label="Filter techniques" style="max-width:260px">
+    <span class="note" style="margin:0">${vis.length} techniques · ${cols.length} tactics · ${nCases} cases · ${nInd} linked indicators</span></div>
+   ${sel ? mtDetail(sel) : `<p class="note" style="margin:0 0 10px">Built from the ATT&CK mappings in the IMS cases. Darker cells appear in more cases. Pick a technique to see its cases, indicators and actors.</p>`}
+   ${cols.length ? `<div class="mtx" role="list">${cols.map(([t, xs]) => `<div class="mtx-col" role="listitem"><div class="mtx-h">${esc(t)}<small>${xs.length} technique${xs.length > 1 ? "s" : ""}</small></div>${xs.map(x => `<button type="button" class="mtx-t" data-mt="${esc(x.id)}" aria-pressed="${tipMt === x.id}" style="--h:${Math.round(6 + 34 * x.cases.size / max)}"><span class="mono">${esc(x.id)}</span><span>${esc(x.n)}</span><small>${x.cases.size} case${x.cases.size > 1 ? "s" : ""}${x.ind.length ? ` · ${x.ind.length} IOC${x.ind.length > 1 ? "s" : ""}` : ""}</small></button>`).join("")}</div>`).join("")}</div>` : `<p class="empty">No technique matches this filter.</p>`}`;
+  $("mtA").onchange = () => { tipMtA = $("mtA").value; tipMitre(T, B, L) };
+  $("mtQ").oninput = () => { tipMtQ = $("mtQ").value; const p = $("mtQ").selectionStart; tipMitre(T, B, L); const i = $("mtQ"); i.focus(); i.setSelectionRange(p, p) };
+  const cl = $("mtClose"); if (cl) cl.onclick = () => { tipMt = ""; tipMitre(T, B, L) };
+}
+function mtDetail(x) {
+  const u = mtUrl(x.id), cs = [...x.cases].map(id => C.find(c => c.id === id)).filter(Boolean), acts = [...x.act].map(a => ACTORS.find(z => z[0] === a)).filter(Boolean);
+  return `<div class="box mt-d"><div class="boxh"><span class="mono">${esc(x.id)}</span><b>${esc(x.n)}</b><span class="note" style="margin:0 0 0 auto">${[...x.tac].map(esc).join(" · ")}</span><button type="button" class="btn sm" id="mtClose">Close</button></div><div class="boxb">
+   ${u ? `<p style="margin-top:0"><a href="${u}" target="_blank" rel="noopener">${I.open}Open ${esc(x.id)} on attack.mitre.org</a></p>` : ""}
+   ${Object.keys(x.names).length > 1 ? `<div class="note" style="margin:0 0 4px">Names used in the cases</div><div class="rels">${Object.keys(x.names).map(n => `<span class="tag">${esc(n)}</span>`).join(" ")}</div>` : ""}
+   <div class="note" style="margin:10px 0 4px">Actors (by case collection)</div><div class="rels">${acts.length ? acts.map(a => `<span class="tag">${esc(a[1])}</span>`).join(" ") : `<span class="sub">None attributed</span>`}</div>
+   <div class="note" style="margin:10px 0 4px">Linked indicators (${x.ind.length})</div><div class="rels">${x.ind.length ? x.ind.slice(0, 40).map(r => ent(r.v, r.t)).join(" ") : `<span class="sub">No indicators mapped to this technique</span>`}</div>
+   <div class="note" style="margin:10px 0 4px">IMS cases (${cs.length})</div>${caseList(cs.slice(0, 25))}${cs.length > 25 ? `<p class="note">Showing 25 of ${cs.length}.</p>` : ""}</div></div>`;
+}
+
+/* ---------- TIP · feeds ---------- */
+const fTxt = r => r.src.map(s => `${s.info || ""} ${s.ctx || ""}`).join(" ");
+const BADV = r => r.vd === "malicious" || r.vd === "suspicious";
+const TIP_FEEDS = [
+ ["Source feeds", "case", "CaseDesk Analyst Intel", "Indicators confirmed in investigated IMS cases", r => r.src.some(s => s.k === "case")],
+ ["Source feeds", "osint", "CaseDesk OSINT (simulated)", "Reputation feed used by the simulator", r => r.src.some(s => s.k === "feed")],
+ ["Source feeds", "sim", "Simulator sightings", "Indicators seen in simulator alerts", r => r.src.some(s => s.k === "sim")],
+ ["Source feeds", "sandbox", "Sandbox", "Detonation verdicts for attachments and payloads", r => r.src.some(s => s.k === "sandbox")],
+ ["Source feeds", "url", "URL analyser", "Crawled phishing and lure pages", r => r.src.some(s => s.k === "url")],
+ ["Source feeds", "custom", "Analyst submissions", "Indicators you added", r => r.src.some(s => s.k === "custom")],
+ ["Blocklists", "bl-ip", "Malicious IP blocklist", "Every IP address with a malicious verdict", r => r.t === "ip" && r.vd === "malicious"],
+ ["Blocklists", "bl-dom", "Malicious domain blocklist", "Domains with a malicious verdict", r => r.t === "domain" && r.vd === "malicious"],
+ ["Blocklists", "bl-url", "Malicious URL blocklist", "Full URLs with a malicious verdict", r => r.t === "url" && r.vd === "malicious"],
+ ["Blocklists", "bl-hash", "Malware hash list", "File hashes with a malicious verdict", r => r.t === "hash" && r.vd === "malicious"],
+ ["Blocklists", "bl-mail", "Malicious sender list", "Email addresses with a malicious verdict", r => r.t === "email" && r.vd === "malicious"],
+ ["Blocklists", "hi", "High-confidence block", "Malicious with a score of 85 or more: safe to block automatically", r => r.vd === "malicious" && r.score >= 85],
+ ["Themed feeds", "phish", "Phishing infrastructure", "Malicious or suspicious, with phishing, lure, credential or spoofing context", r => BADV(r) && /phish|lure|credential|harvest|spoof|aitm|fake login|look-?alike|typo/i.test(fTxt(r))],
+ ["Themed feeds", "c2", "Command and control", "Malicious or suspicious, with C2, beacon or callback context", r => BADV(r) && /\bc2\b|command.and.control|beacon|call-?back|implant|cobalt/i.test(fTxt(r))],
+ ["Themed feeds", "ransom", "Ransomware", "Malicious or suspicious, with ransomware context", r => BADV(r) && /ransom|encrypt(ed|or)|\.lockd/i.test(fTxt(r))],
+ ["Themed feeds", "exfil", "Exfiltration and file sharing", "Malicious or suspicious, with exfiltration, upload or file-sharing context", r => BADV(r) && /exfil|upload|file.?shar|paste|cloud storage|transfer\.sh|mega/i.test(fTxt(r))],
+ ["Themed feeds", "actor", "Actor-attributed", "Indicators linked to a training threat actor", r => r.act.size > 0],
+ ["Themed feeds", "mitre", "MITRE-mapped", "Indicators linked to at least one ATT&CK technique", r => r.ttp.size > 0],
+ ["Quality and review", "sus", "Needs review", "Highest verdict is suspicious: no source marks them malicious", r => r.vd === "suspicious"],
+ ["Quality and review", "conf", "Conflicting verdicts", "One source says malicious, another says benign", r => r.conf],
+ ["Quality and review", "single", "Single-source malicious", "Malicious on only one source: check before blocking", r => r.vd === "malicious" && r.src.length === 1],
+ ["Quality and review", "good", "Known good (allow-list candidates)", "Benign verdicts: vendors, partners, corporate services", r => r.vd === "benign"]
+];
+function tipRowsHTML(f) {
+  return `<div class="tw"><table class="t"><thead><tr><th>Indicator</th><th>Type</th><th>Verdict</th><th>Score</th><th>Sources</th><th>Actor</th></tr></thead><tbody>${f.slice(0, 150).map(r => `<tr><td>${ent(r.v, r.t)}</td><td class="sub">${r.t}</td><td>${vpill(r.vd)}${r.conf ? ' <span class="tag" title="Sources disagree">conflict</span>' : ""}</td><td class="mono">${r.score}</td><td class="mono">${r.src.length}</td><td class="sub">${[...r.act].map(a => esc((ACTORS.find(x => x[0] === a) || [])[1])).join(", ")}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function tipFeeds(T, B, L, sim) {
+  const fd = TIP_FEEDS.find(f => f[1] === tipFeed);
+  if (fd) {
+    const f = L.filter(fd[4]).sort((a, b) => VR[b.vd] - VR[a.vd] || b.score - a.score);
+    T.innerHTML = `<div class="pfil"><button type="button" class="btn sm" id="fBack">${I.chev}All feeds</button><b>${esc(fd[2])}</b><span class="note" style="margin:0">${esc(fd[3])} · ${f.length.toLocaleString()} indicators${f.length > 150 ? " · first 150" : ""}</span><button type="button" class="btn sm" id="fCsv" style="margin-left:auto">${I.download}Export CSV</button></div>${f.length ? tipRowsHTML(f) : `<p class="empty">No indicators in this feed for the current context.</p>`}`;
+    $("fBack").onclick = () => { tipFeed = ""; tipFeeds(T, B, L, sim) };
+    $("fCsv").onclick = () => { const q = x => `"${String(x).replace(/"/g, '""')}"`; const csv = ["indicator,type,verdict,score,sources,actors", ...f.map(r => [r.v, r.t, r.vd, r.score, r.src.length, [...r.act].join(" ")].map(q).join(","))].join("\n");
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = `tip-feed-${fd[1]}.csv`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove() }, 500) };
+    return;
+  }
+  const groups = [...new Set(TIP_FEEDS.map(f => f[0]))];
+  T.innerHTML = `<p class="note" style="margin:0 0 10px">${TIP_FEEDS.length} feeds. Source feeds come from the lab's tools; the others are filters over the same indicators, recalculated every time you open this page.</p>${groups.map(g => `<h3 class="feedgh">${esc(g)}</h3><div class="feedg">${TIP_FEEDS.filter(f => f[0] === g).map(fd => { const f = L.filter(fd[4]); const by = f.reduce((a, r) => (a[r.t] = (a[r.t] || 0) + 1, a), {}); const last = f.flatMap(r => r.when).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop();
+    return `<button type="button" class="feedc" data-feed="${fd[1]}"><b>${esc(fd[2])}</b><span class="sub">${esc(fd[3])}</span><span class="feedn">${f.length.toLocaleString()}</span><span class="note" style="margin:0">${Object.entries(by).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(" · ") || "empty"}${last ? ` · last seen ${esc(last)}` : ""}</span></button>` }).join("")}</div>`).join("")}`;
+  T.querySelectorAll("[data-feed]").forEach(b => b.onclick = () => { tipFeed = b.dataset.feed; tipFeeds(T, B, L, sim) });
+}
 function tipAddDlg(B, v0) {
   let d = $("dTip"); if (!d) { d = document.createElement("dialog"); d.id = "dTip"; document.body.appendChild(d) }
   d.innerHTML = `<div class="dh">${I.plus}Add an indicator</div><div class="db"><label class="lbl" for="tiV">Value</label><input type="text" id="tiV" value="${esc(v0 || "")}"><label class="lbl" for="tiD">Verdict</label><select id="tiD">${["malicious", "suspicious", "benign"].map(x => `<option value="${x}">${VLBL[x]}</option>`).join("")}</select><label class="lbl" for="tiN">Context</label><input type="text" id="tiN" placeholder="Where you saw it and why"><p class="note" id="tiM"></p></div><div class="df"><button class="btn" id="tiX">Cancel</button><button class="btn pri" id="tiS">Save indicator</button></div>`;
   $("tiX").onclick = () => d.close();
   $("tiS").onclick = () => { const v = $("tiV").value.trim(); if (!v || entType(v) === "text" || entType(v) === "host") { $("tiM").textContent = "Enter an IP, domain, URL, email address or hash."; return }
-    platS.custom = platS.custom || {}; platS.custom[v.toLowerCase()] = { v, vd: $("tiD").value, note: $("tiN").value.trim(), t: ctxNow() }; SV("soc-plat", platS); TIPDB = null; d.close(); tipQ = v; tipView(B) };
+    platS.custom = platS.custom || {}; platS.custom[v.toLowerCase()] = { v, vd: $("tiD").value, note: $("tiN").value.trim(), t: ctxNow() }; SV("soc-plat", platS); TIPDB = null; MTDB = null; d.close(); tipQ = v; tipView(B) };
   d.showModal();
 }
 function tipInd(T, v, B) {
@@ -3341,7 +3482,7 @@ function tipInd(T, v, B) {
    <div class="g2"><div class="box"><div class="boxh">Sources and verdicts</div><div class="boxb"><table class="t"><thead><tr><th>Source</th><th>Verdict</th><th>Context</th></tr></thead><tbody>${r.src.map(s => `<tr><td class="sub">${esc(SL[s.k])}${s.k === "case" ? ` <a href="#a-${esc(s.id)}" class="mono">${esc(s.id)}</a>` : s.k === "sim" ? ` <span class="mono">${esc(s.sc)} · ${s.id}</span>` : s.k === "feed" ? `<div class="mono">${esc(s.score)}</div>` : ""}</td><td>${vpill(s.v)}</td><td>${esc(s.info || "")}${s.ctx ? `<div class="note" style="margin:0">${esc(s.ctx)}</div>` : ""}</td></tr>`).join("")}</tbody></table></div></div>
     <div style="display:grid;gap:14px;align-content:start"><div class="box"><div class="boxh">${I.siem}Sightings in the SIEM · ${esc(isSim() ? PCTX.sc.id : "lab")}</div><div class="boxb">${sightHTML(si, r.v)}</div></div>
      ${r.rel.size ? `<div class="box"><div class="boxh">Related indicators</div><div class="boxb rels">${[...r.rel].slice(0, 24).map(x => ent(x)).join(" ")}</div></div>` : ""}
-     ${r.ttp.size ? `<div class="box"><div class="boxh">MITRE ATT&CK</div><div class="boxb rels">${[...r.ttp].map(x => `<span class="tag mono">${esc(x)}</span>`).join(" ")}</div></div>` : ""}
+     ${r.ttp.size ? `<div class="box"><div class="boxh">MITRE ATT&CK</div><div class="boxb rels">${[...r.ttp].map(x => { const n = (tipMitreBuild().T[x] || {}).n; return `<button type="button" class="tag mono mt-chip" data-mt="${esc(x)}" title="${esc(n || x)} · open in the MITRE ATT&CK view">${esc(x)}</button>` }).join(" ")}</div></div>` : ""}
      <div class="box"><div class="boxh">Analyst notes</div><div class="boxb">${(S.notes[r.v] || []).map(n => `<div class="log"><small>${esc(n.t)}</small>${esc(n.x)}</div>`).join("")}<div style="display:flex;gap:6px;margin-top:6px"><input type="text" id="tNote" placeholder="Add a note for the team"><button class="btn sm" id="tNoteB">Add</button></div></div></div></div></div>
    ${cases.length ? `<div class="box" style="margin-top:14px"><div class="boxh">Seen in IMS cases (${cases.length})</div><div class="boxb">${caseList(cases.map(s => C.find(c => c.id === s.id)).filter(Boolean))}</div></div>` : ""}
    ${sims.length ? `<div class="box" style="margin-top:14px"><div class="boxh">Seen in simulator alerts (${sims.length})</div><div class="boxb"><table class="t"><tbody>${sims.map(s => `<tr><td class="mono">${esc(s.sc)} · ${s.id}</td><td>${esc(s.ctx)}</td><td>${esc(s.info)}</td></tr>`).join("")}</tbody></table></div></div>` : ""}`;
@@ -3622,7 +3763,7 @@ function platPage(kind, arg) {
   $("crumb").innerHTML = `<b>${T[0]}</b>`;
   $("main").innerHTML = `<div class="ph" style="--pc:${T[3]}"><div><h1>${T[1]}${T[0]}</h1><div class="sub">${T[2]}</div></div></div><div id="pB"></div>`;
   const B = $("pB");
-  if (kind === "tip") { if (arg === "actors") { tipSub = "act"; tipQ = "" } else tipQ = arg || ""; tipView(B) }
+  if (kind === "tip") { const R = { db: "ind", mitre: "mitre", actors: "act", feeds: "feeds", watch: "watch" }; if (R[arg]) { tipSub = R[arg]; tipQ = "" } else if (arg) tipQ = arg; else { tipSub = "home"; tipQ = "" } tipView(B) }
   if (kind === "edr") { if (arg) { edrHost = arg; edrSub = "host" } else if (edrSub === "host") edrSub = "hosts"; edrView(B) }
   if (kind === "soar") { if (arg === "run") soarSub = "run"; soarView(B) }
 }
