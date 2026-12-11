@@ -1,0 +1,7 @@
+asset_id,service,owner,criticality,exposure,cvss,known_exploited,evidence,mitigation
+APP-PAY-01,Payment API,Payments,Critical,Internet-facing,9.8,Yes,Vendor advisory and version verified,Vendor fix available; maintenance window required
+ID-DC-02,Directory service,Identity Ops,Critical,Internal,8.6,No,Scanner result; version confirmation pending,Restrict administration path; validate patch compatibility
+FILE-HR-03,HR document portal,People Systems,High,Internet-facing,7.5,Yes,Confirmed affected version; no exploit telemetry,Temporary access restriction and tested update
+API-DEV-11,Developer API,Engineering,Medium,Behind gateway,9.1,No,Authenticated scan; owner validation needed,Gateway allow-list; verify deployed build
+LOG-01,Central log archive,Security Operations,High,Internal,6.5,No,Configuration review; no known affected service,Least-privilege review scheduled
+WS-QA-04,QA test workstation,Quality Engineering,Low,Isolated lab,9.8,No,Lab inventory and network isolation verified,Keep isolated; rebuild from approved image

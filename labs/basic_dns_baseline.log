@@ -1,0 +1,10 @@
+2026-11-19T09:00:00Z client=10.20.2.11 qname=portal.example qtype=A result=NOERROR
+2026-11-19T09:00:08Z client=10.20.2.11 qname=calendar.example qtype=A result=NOERROR
+2026-11-19T09:00:19Z client=10.20.2.18 qname=updates.example qtype=A result=NOERROR
+2026-11-19T09:01:00Z client=10.20.2.11 qname=portal.example qtype=AAAA result=NOERROR
+2026-11-19T09:01:11Z client=10.20.2.33 qname=docs.example qtype=A result=NOERROR
+2026-11-19T09:01:22Z client=10.20.2.18 qname=updates.example qtype=AAAA result=NOERROR
+2026-11-19T09:02:03Z client=10.20.2.44 qname=sync-gw.example qtype=TXT result=NOERROR
+2026-11-19T09:02:33Z client=10.20.2.44 qname=sync-gw.example qtype=TXT result=NOERROR
+2026-11-19T09:03:03Z client=10.20.2.44 qname=sync-gw.example qtype=TXT result=NOERROR
+2026-11-19T09:03:33Z client=10.20.2.44 qname=sync-gw.example qtype=TXT result=SERVFAIL

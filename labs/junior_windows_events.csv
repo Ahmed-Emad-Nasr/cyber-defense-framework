@@ -1,0 +1,8 @@
+UtcTime,Computer,EventID,User,LogonType,SourceIP,Process,Note
+2026-11-19T07:55:03Z,WS-HR-04,4624,EXAMPLE\m.salah,2,10.20.5.18,explorer.exe,Interactive logon on managed workstation
+2026-11-19T08:02:14Z,WS-HR-04,4625,EXAMPLE\m.salah,2,10.20.5.18,winlogon.exe,One mistyped password
+2026-11-19T08:05:11Z,WS-HR-04,4624,EXAMPLE\m.salah,2,10.20.5.18,explorer.exe,Successful logon after typo
+2026-11-19T08:11:20Z,WS-HR-04,4688,EXAMPLE\m.salah,2,10.20.5.18,excel.exe,Opened approved payroll worksheet
+2026-11-19T08:14:41Z,WS-HR-04,4688,EXAMPLE\m.salah,2,10.20.5.18,chrome.exe,Opened internal HR portal
+2026-11-19T08:30:02Z,SRV-APP-02,4624,EXAMPLE\svc-app,5,10.20.8.12,services.exe,Expected service logon from application host
+2026-11-19T08:36:44Z,SRV-APP-02,4672,EXAMPLE\svc-app,5,10.20.8.12,services.exe,Privileged rights assigned to service token

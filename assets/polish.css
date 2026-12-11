@@ -1,0 +1,67 @@
+/* polish.css: light visual refinements on top of style.css (uses its variables) */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+p,li,.why,.lesson{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+::selection{background:color-mix(in srgb,var(--act) 35%,transparent);color:var(--ink)}
+/* scrollbars */
+*{scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--line2);border-radius:8px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:var(--dim)}
+/* smoother interactions */
+a,button,.card,.qopt,.opt,.mod,[role=button]{transition:background-color .15s,border-color .15s,color .15s,box-shadow .15s,transform .15s}
+@media(prefers-reduced-motion:no-preference){
+ .card:hover,.mod:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.28)}
+ button:active{transform:translateY(1px)}
+}
+.hero{background-image:radial-gradient(900px 260px at 85% -20%,color-mix(in srgb,var(--act) 14%,transparent),transparent 70%)}
+.card,.panel{box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 1px 2px rgba(0,0,0,.18)}
+/* readable Arabic mixed with English */
+[lang=ar],.ar{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",var(--sans);line-height:1.85}
+/* tables never break layout */
+table{max-width:100%}
+.tblwrap,.scroll-x{overflow-x:auto}
+/* skip link for keyboard users */
+.skip{position:absolute;left:-999px;top:8px;background:var(--act);color:#000;padding:8px 12px;border-radius:8px;z-index:10000;font-weight:600}
+.skip:link,.skip:visited{color:#000}
+.skip:focus{left:8px}
+/* back to top */
+#toTop{position:fixed;right:16px;bottom:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;z-index:50}
+#toTop.on{opacity:1;pointer-events:auto}
+@media(max-width:860px){#toTop{bottom:76px}}
+@media print{#toTop,.skip{display:none}}
+/* small screens: the top nav scrolls inside itself instead of widening the page */
+header,.hdr,.topbar{min-width:0}
+.topnav{min-width:0;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+html{overflow-x:clip}
+main.wrap>*,main.wrap section,.shead,.shead>*{min-width:0;max-width:100%}
+/* consistent keyboard and touch affordances */
+:where(button,a,input,select,textarea,[role=button]):focus-visible{outline:3px solid color-mix(in srgb,var(--act) 78%,white);outline-offset:2px}
+:where(input,select,textarea){max-width:100%}
+button:disabled,[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+details>summary{border-radius:6px}
+details>summary:hover{color:var(--act)}
+table tbody tr:hover{background:color-mix(in srgb,var(--act) 5%,transparent)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+/* Asset triage heat map and scoring exercise */
+.risk-heat{width:100%;min-width:660px;border-collapse:separate;border-spacing:4px}
+.risk-heat th,.risk-heat td{padding:9px 10px;border:1px solid var(--line2);border-radius:8px;text-align:center;vertical-align:middle}
+.risk-heat th{background:var(--panel2);font-size:12px}
+.risk-heat td{min-width:100px}
+.risk-heat td small{display:block;margin-top:5px;font-size:11px;line-height:1.55;overflow-wrap:anywhere}
+.heat-routine{background:color-mix(in srgb,#22c55e 15%,var(--panel))}
+.heat-moderate{background:color-mix(in srgb,#eab308 20%,var(--panel))}
+.heat-high{background:color-mix(in srgb,#f97316 23%,var(--panel))}
+.heat-critical{background:color-mix(in srgb,#ef4444 27%,var(--panel))}
+.risk-legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.risk-legend span{padding:4px 9px;border-radius:99px;font-size:12px}
+.risk-reasons{display:grid;gap:8px;margin:12px 0;padding:12px;border:1px solid var(--line2);border-radius:10px}
+.risk-reasons label{display:flex;gap:8px;align-items:flex-start}
+.risk-reasons input{margin-top:4px}
+.risk-decoy{color:var(--dim)}
+.risk-result{margin-top:12px;padding:12px;border:1px solid var(--line2);border-radius:10px;background:var(--panel2)}
+.risk-result p{margin:6px 0}
+@media(max-width:600px){.risk-heat{min-width:600px}.risk-reasons{padding:9px}}

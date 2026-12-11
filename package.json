@@ -1,0 +1,8 @@
+{
+  "name": "cyber-defense-framework",
+  "description": "Offline-first cybersecurity training platform: SOC, incident response, threat hunting, and GRC.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/yaml-lite.test.js tests/advanced-content.test.js tests/expanded-practice.test.js tests/training-integrity.test.js tests/coach.test.js tests/static-hosting.test.js tests/js-syntax.test.js"
+  }
+}

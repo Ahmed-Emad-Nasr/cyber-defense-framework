@@ -1,0 +1,13 @@
+time_utc,computer,event_id,actor,target,source_ip,logon_type,process,ticket,details
+2026-12-10T08:55:02Z,DC-01,4625,m.salah,m.salah,10.20.4.18,3,,,"Single failed network logon"
+2026-12-10T08:55:20Z,DC-01,4625,m.salah,m.salah,10.20.4.18,3,,,"Second failure; same host and account"
+2026-12-10T08:56:04Z,DC-01,4624,m.salah,m.salah,10.20.4.18,3,,,"Successful logon after two failures"
+2026-12-10T08:56:05Z,DC-01,4768,m.salah,m.salah,10.20.4.18,3,,"","Kerberos ticket-granting ticket requested"
+2026-12-10T08:56:08Z,DC-01,4769,m.salah,portal-svc,10.20.4.18,3,,"","Service ticket request"
+2026-12-10T09:03:11Z,DC-01,4625,svc-report,svc-report,10.20.4.18,3,,,"Service account authentication failure"
+2026-12-10T09:04:02Z,DC-01,4728,admin.ops,svc-report,10.20.4.12,,,"","Added to a privileged group; no matching change ID in this extract"
+2026-12-10T09:05:18Z,DC-01,4624,svc-report,svc-report,10.20.4.18,3,,,"Successful network logon after group change"
+2026-12-10T09:05:19Z,DC-01,4672,svc-report,svc-report,10.20.4.18,3,,,"Special privileges assigned to the new logon token"
+2026-12-10T09:06:30Z,DC-01,4769,svc-report,files-svc,10.20.4.18,3,,"","Service ticket request; endpoint audit source is delayed"
+2026-12-10T09:10:01Z,DC-02,4624,svc-backup,svc-backup,10.20.4.30,3,,CHG-4881,"Approved backup service sign-in"
+2026-12-10T09:12:10Z,DC-01,4728,admin.ops,svc-backup,10.20.4.12,,"",CHG-4881,"Approved membership update; scope matches ticket"

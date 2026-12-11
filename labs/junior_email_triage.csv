@@ -1,0 +1,6 @@
+UtcTime,MessageId,DisplayName,EnvelopeDomain,Recipient,SPF,DKIM,Gateway,UserAction
+2026-11-19T11:00:01Z,MAIL-101,Parcel Support,parcel-notice.example,a.amin@nilemart.example,Pass,Pass,Delivered,Not opened
+2026-11-19T11:01:12Z,MAIL-102,Payroll Team,payroll-update.example,m.salah@nilemart.example,Fail,None,Quarantined,None
+2026-11-19T11:02:28Z,MAIL-103,IT Helpdesk,helpdesk.example,l.hassan@nilemart.example,Pass,Pass,Delivered,Internal ticket notice
+2026-11-19T11:03:40Z,MAIL-104,Parcel Support,parcel-notice.example,s.kamel@nilemart.example,Fail,Fail,Delivered,Link visited
+2026-11-19T11:05:03Z,MAIL-105,Finance Reports,finance.example,m.salah@nilemart.example,Pass,Pass,Delivered,Expected monthly report

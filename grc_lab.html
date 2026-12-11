@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRC Lab · Practice</title>
+<meta name="description" content="GRC Lab: interactive simulations for risk assessment, ALE/ROSI, control mapping, audit sampling, vendor risk, BIA, PCI DSS and DPIA.">
+<meta name="theme-color" content="#151C2B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cyber Defense Framework">
+<meta property="og:title" content="GRC Lab · Practice">
+<meta property="og:description" content="GRC Lab: interactive simulations for risk assessment, ALE/ROSI, control mapping, audit sampling, vendor risk, BIA, PCI DSS and DPIA.">
+<meta property="og:url" content="https://ahmed-emad-nasr.github.io/cyber-defense-framework/grc_lab.html">
+<meta property="og:image" content="https://ahmed-emad-nasr.github.io/cyber-defense-framework/imgs/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cyber Defense Framework: offline cybersecurity training">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahmed Emad Nasr">
+<link rel="icon" href="data:image/svg+xml,&lt;svg viewBox=&quot;0 0 32 32&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;path d=&quot;M16 2 28 8v8c0 7-5 12-12 14C9 28 4 23 4 16V8z&quot; fill=&quot;%231D1730&quot; stroke=&quot;%23A78BFA&quot; stroke-width=&quot;2&quot;/&gt;&lt;path d=&quot;m10 16 4 4 8-8&quot; fill=&quot;none&quot; stroke=&quot;%23F9F9FB&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/svg&gt;">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/polish.css">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{--act:#a78bfa;--act2:#8b5cf6;--bg:#120d22;--panel:#1d1730;--panel2:#241c3d;--line:#34294f;--line2:#45375f}
+body{background:radial-gradient(1200px 600px at 85% -10%,#2a1b55 0,transparent 60%),var(--bg)}
+.topnav{display:flex;gap:4px}.topnav a{color:var(--mut);text-decoration:none;padding:6px 11px;border-radius:7px;font-size:14.5px}.topnav a:hover{background:var(--panel2);color:var(--ink)}.topnav a[aria-current]{color:var(--act);background:var(--panel2)}
+.kick{font:600 12.5px var(--mono);letter-spacing:.6px;color:var(--act);text-transform:uppercase}
+.hero{display:flex;gap:24px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding:26px 0 8px}.hero h1{font-size:40px;margin:4px 0 6px}.lead{color:var(--mut);max-width:820px;margin:0}
+.stat{display:flex;gap:12px}.stat div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 18px;min-width:130px}.stat b{font-size:26px;color:var(--act);display:block}.stat small{color:var(--mut)}
+.sec{font-size:20px;margin:30px 0 12px;display:flex;gap:10px;align-items:baseline}.sec small{color:var(--dim);font-size:13.5px;font-weight:400}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--act);border-radius:12px;padding:15px 16px;text-decoration:none;color:var(--ink);transition:.15s}
+.card.case{border-left-color:#f0abfc}.card:hover{transform:translateY(-2px);border-color:var(--line2);background:var(--panel2)}
+.card b{font-size:17px}.card p{margin:0;color:var(--mut);font-size:14px;flex:1}.foot2{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.pill{font:600 12px var(--mono);padding:2px 9px;border-radius:20px;border:1px solid var(--line2);color:var(--mut)}.pill.ok{color:#3BC81E;border-color:#3BC81E}.pill.mid{color:#FFBB45;border-color:#FFBB45}.pill.bad{color:#FF5B67;border-color:#FF5B67}
+.mut{color:var(--mut)}.sm{font-size:13px}.mono{font-family:var(--mono)}.note{color:var(--dim);font-size:13px;margin-top:30px}.lnk{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px;background:none;border:0;color:var(--act);cursor:pointer;text-decoration:underline}
+.back{display:inline-block;margin:14px 0 4px;color:var(--mut);text-decoration:none;font-size:14px}.back:hover{color:var(--act)}
+.lhead h1{font-size:30px;margin:4px 0 6px}.intro{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:16px 0;color:var(--ink)}.intro code{font-family:var(--mono);color:var(--act);background:var(--panel2);padding:1px 6px;border-radius:5px}
+.tw{overflow-x:auto}.lt{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lt th{font:600 12.5px var(--mono);text-transform:uppercase;color:var(--act);text-align:left;padding:10px;background:var(--panel2);border-bottom:1px solid var(--line)}
+.lt td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14.5px}.lt tr.good td{background:rgba(59,200,30,.06)}.lt tr.wrong td{background:rgba(255,91,103,.07)}
+select,input[type=number]{background:var(--panel2);color:var(--ink);border:1px solid var(--line2);border-radius:7px;padding:7px 9px;font:inherit;font-size:14px;min-width:150px}
+select.good{border-color:#3BC81E}select.wrong{border-color:#FF5B67}input[type=checkbox],input[type=radio]{accent-color:var(--act);width:17px;height:17px}
+.why{margin-top:8px;padding:8px 11px;border-radius:8px;font-size:14px;border-left:3px solid var(--line2);background:var(--panel2)}.why.ok{border-color:#3BC81E}.why.bad{border-color:#FF5B67}.why.mid{border-color:#FFBB45}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}.btn{background:var(--act);color:#140c2a;border:0;border-radius:8px;padding:9px 18px;font-weight:700;cursor:pointer;text-decoration:none}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2)}
+.lres{display:inline-block;font:600 15px var(--mono);padding:6px 12px;border-radius:8px;border:1px solid}.lres b{font-size:15px}.lres.ok{color:#3BC81E}.lres.mid{color:#FFBB45}.lres.bad{color:#FF5B67}
+.scales{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}.scales>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;display:flex;flex-direction:column;gap:3px}
+.scales b{color:var(--act);font-size:13px;margin-bottom:3px}.scales i{display:inline-block;min-width:18px;height:18px;border-radius:5px;background:var(--panel2);text-align:center;font:600 12px var(--mono);font-style:normal;margin-right:6px;vertical-align:1px}
+.heat{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:18px;align-items:start}.scl{display:flex;flex-direction:column;gap:8px}
+.scn{display:flex;gap:10px;text-align:left;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:14px}.scn>span:nth-child(2){flex:1;min-width:0}.scn .why{flex-basis:100%}
+.scn.on{border-color:var(--act);box-shadow:0 0 0 1px var(--act)}.scn em{display:block;font-style:normal;font:600 12.5px var(--mono);color:var(--act);margin-top:4px}
+.hd{display:inline-grid;place-items:center;width:22px;height:22px;padding:0;box-sizing:border-box;border-radius:50%;background:var(--panel2);border:1px solid var(--line2);font:700 12px var(--mono);flex:none}.hd.on{background:var(--act);color:#140c2a}.hd.model{background:#c084fc;color:#140c2a;border-color:#fff}
+.hm{display:grid;grid-template-columns:26px repeat(5,minmax(0,1fr));gap:4px}.hmt{font:600 12px var(--mono);color:var(--mut);margin-bottom:6px}.ax{display:grid;place-items:center;font:600 12px var(--mono);color:var(--mut)}
+.cell{aspect-ratio:1;border:1px solid var(--line);border-radius:8px;background:color-mix(in srgb,var(--c) 26%,var(--panel));cursor:pointer;position:relative;display:flex;flex-wrap:wrap;gap:2px;align-content:flex-end;padding:4px}
+.cell small{position:absolute;top:4px;left:6px;font:600 11px var(--mono);color:var(--mut)}.cell:hover{outline:2px solid var(--act)}.cell .hd{width:20px;height:20px;font-size:11px}
+.calc{display:grid;grid-template-columns:340px 1fr;gap:16px}.inputs{display:flex;flex-direction:column;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}.inputs label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.outs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;align-content:start}.outs>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}.outs small{color:var(--mut);display:block}.outs b{font:700 21px var(--mono)}.outs .g b{color:#3BC81E}.outs .r b{color:#FF5B67}.outs p{grid-column:1/-1}
+.ex{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}.ex p{margin:0 0 8px}
+.opts{display:flex;flex-direction:column;gap:8px}.opt{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 14px;cursor:pointer;text-align:left;font-size:15px}.opt>span{flex:1}.opt .why{flex-basis:100%}
+.opt.picked{border-color:var(--act);box-shadow:0 0 0 1px var(--act)}.opt.dim{opacity:.85}.opt:hover{border-color:var(--line2)}
+.exh{display:flex;flex-direction:column;gap:8px;margin:16px 0}.exh details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}.exh summary{cursor:pointer;font-weight:600;color:var(--act)}.exh details>div{margin-top:8px;font-size:14.5px}
+.prog{height:6px;background:var(--panel2);border-radius:6px;overflow:hidden;margin:10px 0 16px}.prog div{height:100%;background:var(--act);transition:width .3s}
+.stepc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}.stepc h2{font-size:21px;margin:6px 0 14px}
+@media (max-width:900px){.heat,.calc,.scales{grid-template-columns:1fr}.hero h1{font-size:30px}.topnav a{padding:6px 7px;font-size:13px}}
+</style></head><body>
+<header class="top"><a class="brand" href="index.html#/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 8v8c0 7-5 12-12 14C9 28 4 23 4 16V8z" fill="#1D1730" stroke="#A78BFA" stroke-width="2"/><path d="m10 16 4 4 8-8" fill="none" stroke="#F9F9FB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>GRC Lab</b><small>Ahmed Emad Nasr</small></span></a><span class="sp"></span>
+<nav class="topnav" aria-label="GRC Lab"><a href="#/" aria-current="page">GRC Lab</a><a href="index.html#/m/12">GRC questions</a><a href="index.html#/">Practice</a><a href="study.html">Study Center</a><a href="workbench.html">Workbench</a><a href="investigations.html#home">CaseDesk</a></nav></header>
+<main class="wrap" id="app"><p class="mut">Loading…</p></main>
+<div class="wrap" style="padding-top:0"><p class="foot">© 2026 Ahmed Emad Eldeen Nasr · SOC &amp; Cybersecurity Diploma · GRC Track. All rights reserved. Copying or redistribution is not allowed. All organisations, people and figures in the labs are fictional. Legal content is study material, not legal advice.</p></div>
+<script src="assets/grc_lab_data.js"></script><script src="assets/grc_lab_data2.js"></script><script src="assets/grc_lab_add.js"></script><script src="assets/grc_lab.js"></script><script src="assets/polish.js"></script><script src="assets/site-nav.js"></script>
+</body></html>

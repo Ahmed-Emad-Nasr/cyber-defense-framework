@@ -1,0 +1,11 @@
+UtcTime,Provider,Event,User,Device,SourceIP,Result,Details
+2026-11-18T08:00:11Z,IdP,SignIn,l.hassan,LT-OPS-03,10.20.4.31,Success,Managed device and expected office network
+2026-11-18T08:04:19Z,IdP,SignIn,l.hassan,UNKNOWN,198.51.100.87,Failure,Password accepted but second factor denied
+2026-11-18T08:05:02Z,IdP,MFAChallenge,l.hassan,UNKNOWN,198.51.100.87,Denied,User reported repeated prompt
+2026-11-18T08:06:44Z,IdP,SignIn,l.hassan,UNKNOWN,198.51.100.87,Success,Legacy client; conditional access not applied
+2026-11-18T08:08:03Z,Directory,ConsentGrant,l.hassan,APP-TRAIN-44,198.51.100.87,Success,Mail.Read delegated permission granted
+2026-11-18T08:11:12Z,Mail,RuleCreate,l.hassan,APP-TRAIN-44,198.51.100.87,Success,Forwarding rule to archive-review@outside.example
+2026-11-18T08:17:05Z,Mail,ItemRead,l.hassan,APP-TRAIN-44,198.51.100.87,Success,42 items in a short session
+2026-11-18T08:18:00Z,Helpdesk,UserReport,l.hassan,LT-OPS-03,10.20.4.31,Open,User denies granting consent or creating a rule
+2026-11-18T08:20:00Z,IdP,SignIn,s.kamel,PHONE-22,192.0.2.64,Success,Approved mobile client; expected location
+2026-11-18T08:23:00Z,Audit,FeedHealth,system,tenant-training,local,Delayed,Mailbox audit ingestion is 11 minutes behind

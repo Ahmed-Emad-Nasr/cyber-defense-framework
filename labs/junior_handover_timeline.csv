@@ -1,0 +1,6 @@
+UtcTime,Source,Event,Status,AnalystNote
+2026-11-19T12:00:00Z,EDR,Unsigned file created in user temp,Confirmed,Hash recorded by central console
+2026-11-19T12:03:00Z,Proxy,Connection to 203.0.113.66:443,Confirmed,Process attribution pending
+2026-11-19T12:06:00Z,User,Reports opening a spreadsheet,Unverified,User is available for callback
+2026-11-19T12:10:00Z,Identity,No new privileged sign-in in current feed,Limited,Identity feed is 7 minutes delayed
+2026-11-19T12:15:00Z,IR Lead,Requests evidence and next action,Open,Incident scope is not yet confirmed

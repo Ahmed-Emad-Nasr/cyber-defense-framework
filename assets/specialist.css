@@ -1,0 +1,55 @@
+.specialist{padding-top:24px;padding-bottom:38px}
+.sp-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,280px);gap:22px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(163,234,42,.06))}
+.sp-hero h1{margin:4px 0 10px;font-size:clamp(28px,4vw,42px)}
+.sp-hero p{max-width:780px;color:var(--mut);line-height:1.65}
+.sp-hero.compact{margin:16px 0}
+.sp-kicker{display:block;color:var(--accent,var(--blue));font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.sp-honesty{font-size:13px}
+.sp-stat{display:grid;gap:8px;align-content:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.sp-stat>b{font-size:26px}
+.sp-stat>span,.sp-side>span{font-size:13px;color:var(--mut)}
+.sp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.sp-track,.sp-card,.sp-callout,.sp-case,.sp-side{border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.sp-track{display:block;padding:18px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.sp-track:hover,.sp-track:focus-visible{transform:translateY(-2px);border-color:var(--blue)}
+.sp-track h2{margin:6px 0;font-size:19px}
+.sp-track p{min-height:44px;color:var(--mut);line-height:1.55}
+.sp-track-foot,.sp-card-head,.sp-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sp-track-foot{border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--mut)}
+.sp-track-foot b{color:var(--text)}
+.sp-callout,.sp-case{padding:18px;margin:18px 0}
+.sp-callout li{margin:7px 0}
+.sp-callout p{color:var(--mut)}
+.sp-columns{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:16px;align-items:start}
+.sp-columns h2,.sp-case h2{margin:14px 0}
+.sp-card{padding:16px;margin:12px 0}
+.sp-card h3{font-size:16px;line-height:1.55}
+.sp-card-head{margin-bottom:8px}
+.sp-pill{border-radius:99px;background:var(--panel2);padding:4px 9px;font-size:11px;color:var(--mut)}
+.sp-option{display:flex;align-items:flex-start;gap:10px;padding:10px;margin:7px 0;border:1px solid var(--line);border-radius:10px;cursor:pointer;line-height:1.5}
+.sp-option:has(input:checked){border-color:var(--blue);background:rgba(56,189,248,.07)}
+.sp-option input{margin-top:4px;accent-color:var(--blue);flex:0 0 auto}
+.sp-feedback{margin:12px 0;padding:12px;border-radius:10px}
+.sp-feedback p{margin:5px 0 0}
+.sp-feedback.good{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.35)}
+.sp-feedback.review{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.35)}
+.sp-side{position:sticky;top:14px;display:grid;gap:10px;padding:16px}
+.sp-progress{height:8px;border-radius:99px;background:var(--panel2);overflow:hidden}
+.sp-progress i{display:block;height:100%;background:var(--blue)}
+.sp-side p{margin:0;color:var(--mut);font-size:13px}
+.sp-label{display:block;margin:10px 0 6px;font-weight:700}
+.sp-case textarea{box-sizing:border-box;width:100%;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);color:var(--text);font:inherit;line-height:1.5}
+.sp-actions{justify-content:flex-start;flex-wrap:wrap;margin:10px 0}
+.sp-model{margin:12px 0;padding:14px;border-left:3px solid var(--blue);background:var(--panel2);border-radius:8px;line-height:1.6}
+.sp-rubric{display:grid;gap:8px}
+.sp-rubric label{display:flex;gap:9px;align-items:flex-start}
+.sp-rubric input{accent-color:var(--blue)}
+.sp-score{color:var(--mut)}
+.sp-back{display:inline-block;margin:4px 0 8px}
+.sp-notice{margin:0 0 14px;padding:12px 14px;border:1px solid var(--blue);border-radius:10px;background:var(--panel);color:var(--text)}
+.sp-notice.error{border-color:#ef4444;background:rgba(239,68,68,.1)}
+.sp-notice[hidden]{display:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.danger{border-color:#ff8b93;color:#ff8b93}
+@media(max-width:800px){.sp-hero{grid-template-columns:1fr}.sp-columns{grid-template-columns:1fr}.sp-side{position:static;order:-1}.sp-grid{grid-template-columns:1fr}.sp-track p{min-height:0}}
+@media(prefers-reduced-motion:reduce){.sp-track{transition:none}.sp-track:hover,.sp-track:focus-visible{transform:none}}

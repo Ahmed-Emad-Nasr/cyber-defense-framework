@@ -1,0 +1,8 @@
+UtcTime,EventID,Computer,User,ProcessGuid,Image,CommandLine,ParentImage,ParentCommandLine,Signed,Hash
+2026-11-18T08:13:02Z,1,WS-ENG-14,EXAMPLE\l.kamal,{A001},C:\Program Files\Office\WINWORD.EXE,WINWORD.EXE /n,C:\Windows\explorer.exe,explorer.exe,Yes,sha256:4f81a8
+2026-11-18T08:16:44Z,1,WS-ENG-14,EXAMPLE\l.kamal,{A002},C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,doc_preview.exe --open quote.docx,C:\Program Files\Office\WINWORD.EXE,WINWORD.EXE /n,No,sha256:9c210d
+2026-11-18T08:16:46Z,3,WS-ENG-14,EXAMPLE\l.kamal,{A002},C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,DNS query: docs-cache.example,C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,doc_preview.exe --open quote.docx,No,sha256:9c210d
+2026-11-18T08:16:49Z,22,WS-ENG-14,EXAMPLE\l.kamal,{A002},C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,TCP connection to 203.0.113.74:443,C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,doc_preview.exe --open quote.docx,No,sha256:9c210d
+2026-11-18T08:17:10Z,1,WS-ENG-14,EXAMPLE\l.kamal,{A003},C:\Windows\System32\reg.exe,reg.exe query HKCU\Software\Example\Preview,C:\Users\l.kamal\AppData\Local\Temp\doc_preview.exe,doc_preview.exe --open quote.docx,Yes,sha256:6b20ca
+2026-11-18T08:18:03Z,1,WS-ENG-14,EXAMPLE\l.kamal,{A004},C:\Program Files\Example\Updater\inventory.exe,inventory.exe --daily,C:\Windows\System32\services.exe,services.exe,Yes,sha256:aa104b
+2026-11-18T08:20:00Z,11,WS-ENG-14,EXAMPLE\l.kamal,{A005},C:\Users\l.kamal\AppData\Local\Temp\quote.docx,File created from mail attachment,C:\Program Files\Office\WINWORD.EXE,WINWORD.EXE /n,Unknown,sha256:771b02

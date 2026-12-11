@@ -1,0 +1,9 @@
+UtcTime,CaseId,Action,Item,Operator,SourceHash,DestinationHash,Notes
+2026-11-18T11:00:00Z,IR-208,Collection started,EDR export,analyst-01,sha256:ee10aa,,Exported from central console; source timestamp preserved
+2026-11-18T11:04:00Z,IR-208,Hash verified,EDR export,analyst-01,sha256:ee10aa,sha256:ee10aa,Hashes match
+2026-11-18T11:12:00Z,IR-208,Transferred,EDR export,analyst-01,sha256:ee10aa,sha256:ee10aa,Read-only evidence share
+2026-11-18T11:30:00Z,IR-208,Collection started,APP-07 system log,analyst-02,sha256:71b4c2,,Exported after service restore
+2026-11-18T11:34:00Z,IR-208,Hash verified,APP-07 system log,analyst-02,sha256:71b4c2,sha256:71b4c2,Hash recorded after export
+2026-11-18T11:45:00Z,IR-208,Handoff,APP-07 system log,analyst-02,sha256:71b4c2,,Receiving custodian signature missing
+2026-11-18T12:05:00Z,IR-208,Access logged,EDR export,analyst-03,sha256:ee10aa,sha256:ee10aa,Read-only review
+2026-11-18T12:20:00Z,IR-208,Review complete,APP-07 system log,incident-lead,sha256:71b4c2,sha256:71b4c2,Central records remain available

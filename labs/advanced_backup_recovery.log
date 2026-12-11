@@ -1,0 +1,10 @@
+2026-11-18T14:00:00Z job=BK-401 source=APP-07 target=VAULT-A result=success immutable=true
+2026-11-18T14:05:00Z job=BK-402 source=DB-03 target=VAULT-A result=warning locked_files=2
+2026-11-18T14:12:00Z alert=restore-test source=APP-07 result=integrity_mismatch ticket=IR-208
+2026-11-18T14:18:00Z owner=applications action=restore_started snapshot=2026-11-17T23:00Z approved_by=service-owner
+2026-11-18T14:21:00Z security=edr heartbeat=missing host=APP-07
+2026-11-18T14:27:00Z incident-lead action=restore_paused reason=telemetry_gap
+2026-11-18T14:35:00Z evidence action=central_logs_preserved sources=EDR,identity,proxy
+2026-11-18T14:42:00Z backup-admin action=clean_snapshot_verified snapshot=2026-11-17T23:00Z
+2026-11-18T15:10:00Z service-owner action=isolated_restore_test result=business_checks_pending
+2026-11-18T15:30:00Z incident-lead status=monitoring_required recovery_not_declared

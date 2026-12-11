@@ -1,0 +1,7 @@
+UtcTime,EventID,Computer,User,ProcessGuid,Image,ParentImage,Signed,Network
+2026-11-19T10:00:01Z,1,WS-ENG-02,EXAMPLE\a.amin,{B101},C:\Program Files\Office\EXCEL.EXE,C:\Windows\explorer.exe,Yes,None
+2026-11-19T10:00:05Z,1,WS-ENG-02,EXAMPLE\a.amin,{B102},C:\Program Files\Example\Inventory\inventory.exe,C:\Windows\explorer.exe,Yes,None
+2026-11-19T10:01:11Z,1,WS-ENG-02,EXAMPLE\a.amin,{B103},C:\Users\a.amin\AppData\Local\Temp\sheet_viewer.exe,C:\Program Files\Office\EXCEL.EXE,No,None
+2026-11-19T10:01:14Z,3,WS-ENG-02,EXAMPLE\a.amin,{B103},C:\Users\a.amin\AppData\Local\Temp\sheet_viewer.exe,C:\Users\a.amin\AppData\Local\Temp\sheet_viewer.exe,No,203.0.113.66:443
+2026-11-19T10:01:48Z,11,WS-ENG-02,EXAMPLE\a.amin,{B103},C:\Users\a.amin\AppData\Local\Temp\review.tmp,C:\Users\a.amin\AppData\Local\Temp\sheet_viewer.exe,Unknown,None
+2026-11-19T10:05:00Z,1,WS-ENG-02,EXAMPLE\a.amin,{B104},C:\Windows\System32\notepad.exe,C:\Windows\explorer.exe,Yes,None

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Cyber Defense Framework</title>
+<meta name="description" content="This page does not exist in Cyber Defense Framework.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#151C2B">
+<style>
+:root{--bg:#151C2B;--panel:#1C2538;--line:#2A3550;--text:#F9F9FB;--muted:#9AA3B5;--accent:#A3EA2A}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;padding:24px}
+main{max-width:560px;width:100%}
+.log{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;font:15px/1.7 "JetBrains Mono",ui-monospace,Consolas,monospace;color:var(--muted);overflow-x:auto}
+.log b{color:var(--accent);font-weight:600}
+.log .path{color:var(--text);word-break:break-all}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:32px 0 12px;letter-spacing:-.01em}
+p{color:var(--muted);font-size:17px;line-height:1.6;margin:0 0 28px}
+nav{display:flex;flex-wrap:wrap;gap:12px}
+a{color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:10px 16px;font-size:15px}
+a.primary{background:var(--accent);border-color:var(--accent);color:#151C2B;font-weight:600}
+a:hover{border-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style></head><body>
+<main>
+<div class="log" role="presentation"><b>404</b> GET <span class="path" id="req">/</span><br>verdict: no matching page, nothing to escalate</div>
+<h1>This page doesn’t exist</h1>
+<p>The link may be old or mistyped. Your saved progress is stored in this browser and isn’t affected.</p>
+<nav>
+<a class="primary" id="home" href="./index.html">Go to Practice home</a>
+<a id="labs" href="./labs.html">Training files</a>
+<a id="cases" href="./investigations.html">CaseDesk</a>
+</nav>
+</main>
+<script>
+(function(){
+  var p = location.pathname;
+  document.getElementById("req").textContent = p;
+  // GitHub project sites live under /<repo>/; user sites live at /.
+  var base = "/";
+  if (/\.github\.io$/i.test(location.hostname)) {
+    var first = p.split("/").filter(Boolean)[0];
+    if (first && !/\.[a-z0-9]+$/i.test(first)) base = "/" + first + "/";
+  }
+  var links = { home: "index.html", labs: "labs.html", cases: "investigations.html" };
+  Object.keys(links).forEach(function(id){ document.getElementById(id).href = base + links[id]; });
+})();
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+UtcTime,MessageId,Sender,Recipient,Subject,GatewayAction,UserAction,RelatedEvent
+2026-11-18T09:00:01Z,MSG-8101,shipping@parcel-notice.example,a.amin@example.test,Delivery update,Delivered,Not opened,Training campaign
+2026-11-18T09:02:15Z,MSG-8102,shipping@parcel-notice.example,l.hassan@example.test,Delivery update,Quarantined,None,Same sender and URL
+2026-11-18T09:05:40Z,MSG-8103,shipping@parcel-notice.example,m.salah@example.test,Delivery update,Delivered,Link visited,Proxy event at 09:07Z
+2026-11-18T09:07:03Z,MSG-8103,shipping@parcel-notice.example,m.salah@example.test,Delivery update,URL rewrite,Credential form submitted,No password value retained
+2026-11-18T09:09:17Z,MSG-8104,shipping@parcel-notice.example,s.kamel@example.test,Delivery update,Blocked,None,Gateway reputation rule
+2026-11-18T09:18:20Z,MSG-8103,shipping@parcel-notice.example,m.salah@example.test,Delivery update,Mailbox rule observed,Forward to personal address,Correlate with identity timeline
+2026-11-18T09:26:00Z,MSG-8103,shipping@parcel-notice.example,security@example.test,Delivery update,Reported,Analyst review,User report arrived after click

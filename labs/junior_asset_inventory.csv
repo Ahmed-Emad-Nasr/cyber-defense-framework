@@ -1,0 +1,7 @@
+Asset,Owner,Service,Criticality,Exposure,KnownExploitation,VersionVerified,NextStep
+PAY-API-01,Payments,Payment API,Critical,Internet-facing,Yes,Yes,Validate emergency fix and owner window
+HR-PORTAL-02,People Systems,Employee portal,High,Internet-facing,No,Yes,Confirm tested patch plan
+DC-TRAIN-01,Identity Ops,Directory service,Critical,Internal,No,No,Verify version and administrative path
+QA-WS-04,Quality Engineering,Test workstation,Low,Isolated lab,No,Yes,Keep isolation evidence and rebuild plan
+LOG-ARCH-01,Security Operations,Central log archive,High,Internal,No,Yes,Review access and retention controls
+CI-RUNNER-03,Engineering,Build runner,High,Behind gateway,No,No,Verify image baseline and ephemeral rebuild

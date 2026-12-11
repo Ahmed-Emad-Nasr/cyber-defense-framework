@@ -1,0 +1,7 @@
+2027-06-12T08:00:00Z change ticket=CHG-4812 owner=Identity-Ops scope=SRV-14 service=ReportAgent window=08:00-09:00Z status=approved
+2027-06-12T08:40:00Z windows host=SRV-14 event=4624 logon_type=10 user=svc-report
+2027-06-12T08:42:00Z endpoint host=SRV-14 event=process_start image=CorpReportAgent.exe signer=valid
+2027-06-12T08:43:00Z windows host=SRV-14 event=7045 service=ReportAgent change=CHG-4812
+2027-06-12T08:50:00Z endpoint host=SRV-14 event=child_processes count=0 external_connections=0
+2027-06-12T09:15:00Z audit host=SRV-14 finding=service_image_hash_not_attached_to_change
+2027-06-12T09:20:00Z analyst action=requested=verify_binary_hash_and_service_parameters owner=Identity-Ops

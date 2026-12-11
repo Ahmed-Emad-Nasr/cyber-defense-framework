@@ -1,0 +1,18 @@
+{
+  "name": "Cyber Defense Framework",
+  "short_name": "CyberDefense",
+  "description": "Offline cybersecurity training: SOC operations, incident response, threat hunting, and GRC.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151C2B",
+  "theme_color": "#151C2B",
+  "icons": [
+    {
+      "src": "./imgs/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

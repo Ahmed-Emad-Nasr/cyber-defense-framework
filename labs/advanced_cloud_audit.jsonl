@@ -1,0 +1,8 @@
+{"time":"2026-11-18T13:00:00Z","event":"GetBucketPolicy","actor":"svc-reporting","source":"10.20.8.12","resource":"reports-training","result":"Success","detail":"Read policy; approved daily job"}
+{"time":"2026-11-18T13:12:10Z","event":"PutBucketPolicy","actor":"c.amin","source":"10.20.4.44","resource":"exports-training","result":"Success","detail":"Public access block disabled"}
+{"time":"2026-11-18T13:12:11Z","event":"PolicyChange","actor":"c.amin","source":"10.20.4.44","resource":"exports-training","result":"Success","detail":"Restricted classification retained"}
+{"time":"2026-11-18T13:19:02Z","event":"GetObject","actor":"anonymous","source":"203.0.113.91","resource":"exports-training/monthly.csv","result":"Success","detail":"One object read recorded"}
+{"time":"2026-11-18T13:21:40Z","event":"Alert","actor":"monitor","source":"local","resource":"exports-training","result":"High","detail":"Public policy and restricted label conflict"}
+{"time":"2026-11-18T13:23:05Z","event":"PutBucketPolicy","actor":"incident-response","source":"10.20.1.15","resource":"exports-training","result":"Success","detail":"Public access block restored under emergency ticket IR-208"}
+{"time":"2026-11-18T13:25:00Z","event":"GetObject","actor":"anonymous","source":"203.0.113.91","resource":"exports-training/monthly.csv","result":"Denied","detail":"Access blocked after policy correction"}
+{"time":"2026-11-18T13:29:00Z","event":"FeedHealth","actor":"audit-service","source":"local","resource":"tenant-training","result":"Delayed","detail":"Object audit gap 13:15-13:19 UTC under review"}

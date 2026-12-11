@@ -1,0 +1,10 @@
+2027-06-12T09:58:02Z identity sign_in user=m.amin result=success auth=passkey device=DEV-8841 device_known=false region=EG
+2027-06-12T09:58:04Z identity risk user=m.amin risk=medium reason=new_device
+2027-06-12T09:59:11Z mailbox session user=m.amin action=mailbox_open result=success
+2027-06-12T10:01:14Z mailbox audit user=m.amin action=inbox_rule_create rule=ArchiveOutside destination=archive@outside.example
+2027-06-12T10:02:09Z identity sign_in user=m.amin device=DEV-8841 session=SID-7812 result=active
+2027-06-12T10:03:00Z helpdesk report user=m.amin statement="I did not sign in or create a forwarding rule"
+2027-06-12T10:04:00Z audit pipeline source=mailbox status=delayed last_event=2027-06-12T09:44:00Z queue_depth=184
+2027-06-12T10:05:12Z response session=SID-7812 action=revoked result=success
+2027-06-12T10:06:44Z mailbox audit user=m.amin action=inbox_rule_remove rule=ArchiveOutside result=success
+2027-06-12T10:08:00Z mailbox audit search_window=09:58-10:08 downloads=0 confidence=limited_by_delay

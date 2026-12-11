@@ -1,0 +1,7 @@
+2026-11-19T02:11:02Z app-srv-02 sshd[2011]: Failed password for invalid user guest from 203.0.113.52 port 50111 ssh2
+2026-11-19T02:11:12Z app-srv-02 sshd[2024]: Failed password for invalid user guest from 203.0.113.52 port 50127 ssh2
+2026-11-19T02:12:04Z app-srv-02 sshd[2081]: Accepted publickey for deploy from 10.20.8.9 port 55012 ssh2
+2026-11-19T02:13:00Z app-srv-02 sudo[2110]: deploy : TTY=pts/0 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/systemctl status app.service
+2026-11-19T02:17:42Z app-srv-02 sshd[2218]: Accepted password for support from 203.0.113.52 port 50190 ssh2
+2026-11-19T02:18:11Z app-srv-02 sudo[2242]: support : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/id
+2026-11-19T02:19:00Z app-srv-02 sshd[2260]: Disconnected from 203.0.113.52 port 50190

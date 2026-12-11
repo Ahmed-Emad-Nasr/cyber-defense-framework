@@ -1,0 +1,15 @@
+time_utc,source,record_id,host,user,event,src_ip,dest_ip,domain,detail,confidence,coverage
+2026-12-10T09:00:02Z,proxy,px-001,WS-UPD-02,svc-updater,approved_catalog_request,10.20.4.22,192.0.2.40,updates.example,CHG-4812; scheduled maintenance context,high,complete
+2026-12-10T09:14:08Z,proxy,px-103,WS-HR-18,m.salah,https_connect_allowed,10.20.4.18,203.0.113.44,sync-gw.example,CONNECT allowed; encrypted application content not logged,high,complete
+2026-12-10T09:14:12Z,proxy,px-104,WS-HR-18,m.salah,https_post_allowed,10.20.4.18,203.0.113.44,sync-gw.example,2048 bytes out; URL path and body unavailable to this sensor,high,complete
+2026-12-10T09:14:12Z,ids,77201,WS-HR-18,,tls_flow_observed,10.20.4.18,203.0.113.44,sync-gw.example,Passive IDS observed TLS; action allowed,high,complete
+2026-12-10T09:14:42Z,proxy,px-105,WS-HR-18,m.salah,https_post_allowed,10.20.4.18,203.0.113.44,sync-gw.example,4096 bytes out; repeated destination,high,complete
+2026-12-10T09:16:07Z,dns,dns-77101,WS-HR-18,m.salah,txt_queries,10.20.4.18,10.20.0.53,sync-gw.example,28 TXT requests in 14 minutes; resolver response NOERROR,medium,complete
+2026-12-10T09:16:07Z,ids,77101,WS-HR-18,,long_txt_label_alert,10.20.4.18,10.20.0.53,sync-gw.example,Training analytic; passive IDS action allowed,medium,complete
+2026-12-10T09:17:07Z,ids,77103,WS-HR-18,,long_txt_label_alert,10.20.4.18,10.20.0.53,sync-gw.example,Repeated pattern; not evidence of transferred content,medium,complete
+2026-12-10T09:20:33Z,identity,id-4001,WS-HR-18,m.salah,interactive_signin,10.20.4.18,10.20.0.8,corp.example,Registered workstation; no privileged action in identity feed,high,complete
+2026-12-10T09:22:14Z,edr,edr-091,WS-HR-18,m.salah,process_network_event,10.20.4.18,203.0.113.44,sync-gw.example,Process label browser.exe; parent and file reputation not yet attached,medium,partial
+2026-12-10T09:25:00Z,case,case-001,WS-HR-18,m.salah,user_contact,10.20.4.18,,,User does not recognize the sync activity; identity not independently verified,medium,partial
+2026-12-10T09:28:02Z,proxy,px-301,WS-MGMT-25,svc-inventory,management_request,10.20.4.25,192.0.2.41,inventory.example,CHG-4812 references another host; exception scope mismatch,high,complete
+2026-12-10T09:30:00Z,dns,dns-gap,RES-01,,resolver_audit_delay,,,,"Resolver audit feed delayed for 3 minutes; absence is not evidence of no activity",high,delayed
+2026-12-10T09:34:17Z,proxy,px-112,WS-HR-18,m.salah,https_logout,10.20.4.18,203.0.113.44,sync-gw.example,Session ended; no payload content recorded,high,complete
