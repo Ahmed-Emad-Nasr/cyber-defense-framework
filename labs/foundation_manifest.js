@@ -177,8 +177,8 @@ window.LABS_MANIFEST = (window.LABS_MANIFEST || []).concat([
   },
   {
     file: "network_proxy_access.csv",
-    size: 2114,
-    sha256: "73bbe5fece216c0eef268f7f25fcd87f35f026ff68cc610c0536783276fe330b",
+    size: 2095,
+    sha256: "153cdfb1bb5133bd9cff0bce98af2d5320d598d36eb6105803f68e164c1ceb43",
     level: "Junior",
     kind: "log",
     title: "Forward proxy review: allowed, blocked, and encrypted",
@@ -201,8 +201,8 @@ window.LABS_MANIFEST = (window.LABS_MANIFEST || []).concat([
   },
   {
     file: "network_ids_alerts.jsonl",
-    size: 2226,
-    sha256: "b90af4c308de84277af971950b98e635e348baa777320a14f305b52ce65c7bfb",
+    size: 2219,
+    sha256: "a643de5fe22146fa987711388c250298d9cc07665f344c6745ddf96097a7d93b",
     level: "Junior",
     kind: "log",
     title: "IDS versus IPS: read the action, not just the signature",
@@ -225,8 +225,8 @@ window.LABS_MANIFEST = (window.LABS_MANIFEST || []).concat([
   },
   {
     file: "identity_ad_events.csv",
-    size: 1449,
-    sha256: "00738b59473d0339fef292b76d9ec5ef9e72530cc1809d996d191c4db1bec4e7",
+    size: 1436,
+    sha256: "f085eb76435d39fc21ff7641ac6333f2b8e0b99a85d429fbe58e7c18f3154002",
     level: "Junior",
     kind: "log",
     title: "Active Directory timeline: account, host, and group change",
@@ -249,8 +249,8 @@ window.LABS_MANIFEST = (window.LABS_MANIFEST || []).concat([
   },
   {
     file: "network_defense_capstone.csv",
-    size: 2539,
-    sha256: "999cc09b6a67a45029ec9d1b3be2d738f73ac195c84dc5567caae04f64fe8f98",
+    size: 2524,
+    sha256: "98315c4d3afac032b07cf152afdd52508b85015461ee94ab987d24f7be5694a5",
     level: "Senior",
     kind: "log",
     title: "Network-defense capstone: DNS, proxy, IDS, identity and endpoint",
